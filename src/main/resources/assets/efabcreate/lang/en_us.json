@@ -1,0 +1,9 @@
+{
+  "block.efabcreate.kinetic_interface": "Kinetic Interface",
+  "requirement.efab.rotation_speed": "Min %s RPM",
+  "requirement.efab.kinetic_stress": "Min %s stress",
+  "info.efabcreate.speed": "Speed: %s RPM",
+  "info.efabcreate.stress_capacity": "Stress Capacity: %s",
+  "info.efabcreate.overstressed": "Overstressed!",
+  "config.jade.plugin_efabcreate.efabcreate_block_component": "EFab Create"
+}

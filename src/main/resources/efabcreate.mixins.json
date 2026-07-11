@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "cn.lyxc.efabcreate.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinEFabGridRecipeJSBuilder"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "efabcreate:block/kinetic_interface" },
+    "facing=north": { "model": "efabcreate:block/kinetic_interface", "y": 180 },
+    "facing=east": { "model": "efabcreate:block/kinetic_interface", "y": 270 },
+    "facing=west": { "model": "efabcreate:block/kinetic_interface", "y": 90 }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "efab:grid",
+  "pattern": [
+    "scs",
+    "cbc",
+    "scs"
+  ],
+  "key": {
+    "s": {
+      "item": "create:shaft"
+    },
+    "c": {
+      "item": "create:cogwheel"
+    },
+    "b": {
+      "item": "efab:base"
+    }
+  },
+  "result": {
+    "id": "efabcreate:kinetic_interface"
+  },
+  "tiers": [
+    "steam"
+  ],
+  "time": 100
+}
